@@ -15,7 +15,7 @@ This repository contains code and resources for **spaceee**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/spaceee.git
+   git clone https://github.com/kakashi-hatake070/space-web-demo.git
    ```
 2. Open the folder and follow project-specific files/instructions.
 
